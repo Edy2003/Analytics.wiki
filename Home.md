@@ -1,2 +1,9 @@
-Welcome to the Analytics wiki!
-![image](https://github.com/user-attachments/assets/e32cdc2d-65e4-4a29-aeff-fb7fe8fe0753)
+# Привіт 👋
+## Мене звати Едуард
+### Ви знаходитесь у моєму репозиторії та маєте змогу 
+### переглянути мої пет проєкти у сфері data analyst
+
+Переглядайте наступні сторінки із моїми проєктами
+
+<img width="500" alt="Data-Analyst" src="https://github.com/user-attachments/assets/c51e2b0c-316f-4115-b898-d3a6c33535aa">
+

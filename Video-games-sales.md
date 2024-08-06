@@ -49,7 +49,6 @@ order by Global_sl desc
 3. Super Smash Bros. Brawl
 Також на цей період ігрові платформи набирають своєї пікової популярності
 
-![image](https://github.com/user-attachments/assets/7c500474-c0b1-4a4d-927f-f2083e4924c7)
 ![image](https://github.com/user-attachments/assets/b7807cfd-5260-4ce1-a1ae-2ed80b20da5c)
 
 У даній візуалізації зображено топ 10 платформ за регіональними продажами. З неї ми бачимо, що:

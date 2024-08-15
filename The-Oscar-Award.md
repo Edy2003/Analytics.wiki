@@ -2,15 +2,15 @@
 ## Цей набір даних містить фрагмент бази даних «Оскар», де записані лауреати та номінанти на премію «Оскар» за період з 1927 по 2024 рік.
 ### В даному датасеті я вирішив проаналізувати декілька тенденцій:
 **1. Хто є найуспішнішими режисерами усіх часів за кількістю отриманих Оскарів у цій категорії (топ-3)**
-select name, count(ceremony) as wins_times
+<pre>select name, count(ceremony) as wins_times
 from sql-projects-430609.Sql_projects.OscarAwards
 where category = 'DIRECTING' and winner is true
 group by name
 order by wins_times desc
-limit 3
+limit 3</pre>
 
 **2. Хто з акторів та акторок мав найбільше номінацій на Оскар, але досі не отримав жодного (топ-3)**
-with winners as (select *
+<pre>with winners as (select *
 from sql-projects-430609.Sql_projects.OscarAwards
 where category like 'ACT%' and winner is true)
 
@@ -19,10 +19,10 @@ from sql-projects-430609.Sql_projects.OscarAwards
 where name not in (select name from winners) and category like 'ACT%'
 group by name
 order by times desc
-limit 3
+limit 3</pre>
 
 **3. Хто найчастіше номінувався серед жінок та чоловіків в акторстві**
-with actor as (select name, count(*) as actor_nominations
+<pre>with actor as (select name, count(*) as actor_nominations
 from sql-projects-430609.Sql_projects.OscarAwards
 where category like 'ACTOR% '
 group by name
@@ -38,10 +38,10 @@ limit 1)
 
 select * from actor
 union all
-select * from actress;
+select * from actress;</pre>
 
 **4. Хто з акторів чи акторок найдовше чекав від першої номінації до отримання Оскара**
-with first_nom as(select name, min(year_ceremony) as nom_year
+<pre>with first_nom as(select name, min(year_ceremony) as nom_year
 from sql-projects-430609.Sql_projects.OscarAwards
 where category like 'ACT%' and winner = false
 group by name),
@@ -55,4 +55,4 @@ select first_nom.name, win.win_year - first_nom.nom_year as period
 from first_nom
 inner join win on first_nom.name = win.name
 order by period desc 
-limit 1
+limit 1</pre>

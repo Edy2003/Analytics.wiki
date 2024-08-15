@@ -2,41 +2,41 @@
 ## Цей набір даних містить список відеоігор, продажі яких перевищили 100 000 копій.
 ### В даному датасеті я вирішив проаналізувати декілька тенденцій:
 **1.Регіональні продажі.**
-select genre,Sum(Global_Sales),
+<pre>select genre,Sum(Global_Sales),
 Round((NullIf(sum(NA_Sales),0)*100/sum(Global_Sales)),2) || '%' as NA_sl,
 Round((NullIf(sum(EU_Sales),0)*100/sum(Global_Sales)),2) || '%' as EU_sl,
 Round((NullIf(sum(JP_Sales),0)*100/sum(Global_Sales)),2) || '%' as JP_sl,
 Round((NullIf(sum(Other_Sales),0)*100/sum(Global_Sales)),2) || '%' as Other_sl, 
 from sql-projects-430609.Sql_projects.VgSales
 group by genre
-order by Sum(Global_Sales) desc
+order by Sum(Global_Sales) desc</pre>
 
 **2.Продажі унікальних відеоігор.**
-with uniq_games as (select distinct name as uniq_name
+<pre>with uniq_games as (select distinct name as uniq_name
 from sql-projects-430609.Sql_projects.VgSales)
 select distinct uniq_name, b.global_sales
 from uniq_games
 left join sql-projects-430609.Sql_projects.VgSales as b
 on uniq_games.uniq_name = b.name
-order by b.global_sales desc
+order by b.global_sales desc</pre>
 
 **3. Загальні продажі за платформами.**
-select platform, sum(Global_Sales) as Global_sl
+<pre>select platform, sum(Global_Sales) as Global_sl
 from sql-projects-430609.Sql_projects.VgSales
 group by platform
-order by Global_sl desc
+order by Global_sl desc</pre>
 
 **4. Загальні продажі за жанрами.**
-select genre, sum(Global_Sales) as Global_sl
+<pre>select genre, sum(Global_Sales) as Global_sl
 from sql-projects-430609.Sql_projects.VgSales
 group by genre
-order by Global_sl desc
+order by Global_sl desc</pre>
 
 **5.Продажі по роках.**
-select year, sum(Global_Sales) as Global_sl
+<pre>select year, sum(Global_Sales) as Global_sl
 from sql-projects-430609.Sql_projects.VgSales
 group by year
-order by Global_sl desc
+order by Global_sl desc</pre>
 
 ### Візуалізації
 ![image](https://github.com/user-attachments/assets/8d34f8c8-76e4-4a7e-b88d-b14cec338f24)
@@ -54,5 +54,5 @@ order by Global_sl desc
 У даній візуалізації зображено топ 10 платформ за регіональними продажами. З неї ми бачимо, що:
 1. PS3 є найпопулярнішою
 2. X3650 є найпопулярнішим у Північній Америці
-1. В Європі одинаково користуються попитом як PS3 так і PS2
+3. В Європі одинаково користуються попитом як PS3 так і PS2
 

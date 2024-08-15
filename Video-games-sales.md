@@ -1,4 +1,4 @@
-# Video games sales
+# [Video games sales](https://www.kaggle.com/datasets/ulrikthygepedersen/video-games-sales)
 ## Цей набір даних містить список відеоігор, продажі яких перевищили 100 000 копій.
 ### В даному датасеті я вирішив проаналізувати декілька тенденцій:
 **1.Регіональні продажі.**

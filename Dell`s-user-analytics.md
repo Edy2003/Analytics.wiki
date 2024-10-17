@@ -1,4 +1,5 @@
 # Churn Modelling in Dell [link to dataset](https://www.kaggle.com/datasets/shubh0799/churn-modelling/data)
+# [Link to dashboard](https://public.tableau.com/views/Dellsanalytics/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 ## The dataset is the details of the customers in a company. The column are about it's estimated salary, age, sex, etc. Aiming to provide all details about an employee.
 In this analysis, I tried to reflect some of the main metrics in product analysis, such as churn rate, % of active members, balance rate, and gender prevalence. In my opinion, these metrics help to understand who exactly your target audience is
 

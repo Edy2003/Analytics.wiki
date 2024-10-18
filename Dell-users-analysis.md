@@ -32,7 +32,6 @@ Finally, I grouped all the charts into an interactive dashboard for easy analysi
 ### Based on our analysis, we can say that:
 1. The most active and plateaued audience is men aged 28-40
 2. The largest audience loss is in Germany - 32.4%
-3. 
 
 This is due to a small number of active users and low credit scores.
 Also, strong competition with local brands and manufacturers.

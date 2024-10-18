@@ -1,3 +1,3 @@
 ## Мої контактні дані
-### email - eduardkopcha.com
+### email - eduardkopcha@gmail.com
 ### telegram - https://t.me/eduard_kopcha
